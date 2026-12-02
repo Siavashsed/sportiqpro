@@ -609,5 +609,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why Your Athlete's Return Date Should Never Come From a Calendar",
+    "slug": "return-to-sport-after-injury-framework",
+    "meta_description": "Return to sport after injury should follow test results and load tolerance, not a date. A strength coach's framework for safer progression.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/6539794/pexels-photo-6539794.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2023 Women's World Cup Put ACL Prevention on Trial",
+    "slug": "womens-world-cup-2023-acl-prevention",
+    "meta_description": "The 2023 Women's World Cup exposed how many ACL tears were preventable. A strength coach on the reaction, the data, and what changed for training.",
+    "date": "October 24, 2023",
+    "date_iso": "2023-10-24",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/9517935/pexels-photo-9517935.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "fifa.com",
+      "bmj.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
