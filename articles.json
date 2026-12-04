@@ -660,5 +660,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Team Athletes Don't Need Long Slow Runs to Build an Aerobic Base",
+    "slug": "aerobic-base-team-sport-speed",
+    "meta_description": "Conditioning for team sport athletes: how to build an aerobic base with intervals and easy work while protecting top-end speed. Practical weekly layouts.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/7187825/pexels-photo-7187825.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ncbi.nlm.nih.gov",
+      "journals.lww.com",
+      "journals.humankinetics.com",
+      "link.springer.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
