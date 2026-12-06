@@ -695,5 +695,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Athletes' Core Work Is Training the Wrong Thing",
+    "slug": "core-training-athletes-beyond-planks",
+    "meta_description": "Core training for athletes works best when it resists motion instead of creating it. Here's what I swapped out of my programs and why it worked.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/4720495/pexels-photo-4720495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "link.springer.com",
+      "journals.lww.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
