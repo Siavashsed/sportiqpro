@@ -712,5 +712,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Athletes Need Both Engines, and the Calendar Decides Which One Runs",
+    "slug": "aerobic-base-vs-intervals-athletes",
+    "meta_description": "Aerobic base or high-intensity intervals? A strength coach explains how to sequence both across a season, with research and real mistakes.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/4720830/pexels-photo-4720830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.lww.com",
+      "link.springer.com",
+      "journals.humankinetics.com"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
