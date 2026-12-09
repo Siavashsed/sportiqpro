@@ -746,5 +746,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Athlete's Plateau Is Usually a Recovery Problem, Not a Programming One",
+    "slug": "coach-athletes-through-a-plateau",
+    "meta_description": "Stalled athlete? Learn how to coach through a plateau by diagnosing recovery first, changing one variable, and knowing when to back off.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/841131/pexels-photo-841131.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2020 Shutdown Exposed How Little We Knew About Detraining",
+    "slug": "2020-shutdown-nba-bubble-strength-coaching",
+    "meta_description": "The 2020 shutdown and the NBA bubble forced strength coaches to rebuild athletes from garages. Here's what worked, what failed, and what it means.",
+    "date": "November 04, 2020",
+    "date_iso": "2020-11-04",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/33827144/pexels-photo-33827144.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nba.com",
+      "bjsm.bmj.com",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
