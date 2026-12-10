@@ -781,5 +781,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Cut Your Sets in Half and Keep the Weight on the Bar",
+    "slug": "deload-week-keep-strength-gains",
+    "meta_description": "Deload weeks work when you cut volume, not load. Here's the exact set, rep and intensity plan I use to protect strength gains.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/28636774/pexels-photo-28636774.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "frontiersin.org",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
