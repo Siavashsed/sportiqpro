@@ -798,5 +798,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Heavy Lifters Need Fewer Jumps, Not More",
+    "slug": "jump-training-for-heavy-lifters",
+    "meta_description": "Plyometric training for athletes who lift heavy works best at 40 to 80 contacts per session. Here's how I schedule jumps around squats.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/6388453/pexels-photo-6388453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "link.springer.com",
+      "nsca.com",
+      "bjsm.bmj.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
