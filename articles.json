@@ -833,5 +833,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Recovery Is Slow Biology, and Your Ice Bath Can't Rush It",
+    "slug": "how-recovery-actually-works-physiology-2",
+    "meta_description": "How recovery actually works: what breaks down after training, what rebuilds it, and why sleep and food beat most gadgets.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/4804323/pexels-photo-4804323.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "frontiersin.org",
+      "physoc.onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
