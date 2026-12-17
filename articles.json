@@ -868,5 +868,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 12-Week Strength Program Dies in Week Three",
+    "slug": "build-12-week-strength-program-plan",
+    "meta_description": "A 12-week strength program from scratch needs four lifts, sane volume and a real deload. Here's how I build one for athletes.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/5837247/pexels-photo-5837247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "acsm.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Whoop 4.0 Gave Coaches a Better Strap and the Same Old Question",
+    "slug": "whoop-4-0-launch-2021-coaches",
+    "meta_description": "Whoop 4.0 launched in September 2021 with skin temperature and blood oxygen. Here's what it changed for strength coaches, and what it left alone.",
+    "date": "December 22, 2021",
+    "date_iso": "2021-12-22",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/3931306/pexels-photo-3931306.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whoop.com",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
