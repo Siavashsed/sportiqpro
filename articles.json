@@ -920,5 +920,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Athletes Don't Need a Sixth Hard Day",
+    "slug": "athletes-train-too-much-recover-less",
+    "meta_description": "Why most athletes train too much and recover too little, and how to fix your week with fewer hard days, more sleep and simple tracking.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Calder Whitfield",
+    "image": "https://images.pexels.com/photos/3776810/pexels-photo-3776810.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
