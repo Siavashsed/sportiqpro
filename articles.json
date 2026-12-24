@@ -936,5 +936,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Packed Fixture List? Periodize Your Lifting Around the Ugliest Week",
+    "slug": "periodize-strength-training-congested-schedule",
+    "meta_description": "How to periodize strength training in a congested schedule: keep loads heavy, cut sets, and plan each lift backward from game day.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/13967665/pexels-photo-13967665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Tua's Stumble Just Closed the NFL's 'It's His Back' Loophole",
+    "slug": "tua-nfl-concussion-protocol-change-2022",
+    "meta_description": "The October 2022 NFL concussion protocol change makes ataxia a no-go sign after Tua Tagovailoa. Here's what coaches should copy now.",
+    "date": "June 21, 2022",
+    "date_iso": "2022-06-21",
+    "author": "Mikael Ronstad",
+    "image": "",
+    "outbound_links": [
+      "nfl.com",
+      "nflpa.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
