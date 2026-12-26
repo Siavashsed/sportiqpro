@@ -972,5 +972,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Bar Speed Knows You're Cooked Before You Do",
+    "slug": "velocity-based-training-bar-speed-guide",
+    "meta_description": "Velocity-based training uses bar speed to set load and stop sets. A coach explains the numbers, the traps and where to start.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
