@@ -989,5 +989,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Fastest Athlete Is a Liability Until They Can Stop",
+    "slug": "deceleration-change-of-direction-training",
+    "meta_description": "Train deceleration and change of direction with a staged plan: braking strength, planned cuts, then reaction work. Sets, reps and tests inside.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/39876203/pexels-photo-39876203.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
