@@ -1005,5 +1005,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Athletes Can't Cut Fast Until They Learn to Brake",
+    "slug": "deceleration-training-change-of-direction",
+    "meta_description": "Deceleration training makes changes of direction faster and better controlled. Here's how I coach braking, load it and progress it.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Mikael Ronstad",
+    "image": "https://images.pexels.com/photos/13980451/pexels-photo-13980451.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
