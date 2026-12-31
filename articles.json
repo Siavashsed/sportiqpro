@@ -1053,5 +1053,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Youth Strength Training Is Safe Until Adults Rush the Weight",
+    "slug": "youth-strength-training-safe-progression",
+    "meta_description": "Youth strength training is safe with coaching and patient progression. Here's when to add weight, when to hold, and what parents should watch.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Daniel Webb",
+    "image": "https://images.pexels.com/photos/7307392/pexels-photo-7307392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "who.int",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "17 Games, Same Old August: The NFL's New Load Problem",
+    "slug": "nfl-17-game-season-load-problem",
+    "meta_description": "The NFL's 17-game season arrives in 2021. A strength coach on what it means for player load, injury risk and how you train.",
+    "date": "February 19, 2021",
+    "date_iso": "2021-02-19",
+    "author": "Daniel Webb",
+    "image": "",
+    "outbound_links": [
+      "nfl.com",
+      "nflpa.com",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
